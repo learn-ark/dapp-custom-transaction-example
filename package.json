@@ -39,7 +39,7 @@
     "bytebuffer": "5.0.1"
   },
   "devDependencies": {
-    "@arkecosystem/core-utils": "2.7.25",
+    "@arkecosystem/core-utils": "2.7.26",
     "@sindresorhus/tsconfig": "1.0.2",
     "@types/jest": "26.0.23",
     "@types/node": "14.17.2",
